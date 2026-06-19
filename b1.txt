@@ -1,0 +1,19 @@
+Chọn B
+Lý do lựa chọn
+Phương án B là tối ưu nhất vì chứa đầy đủ 5 thành phần của một prompt tốt:
+Vai trò: Java Senior Developer.
+Mục tiêu: Refactor code sang dạng Guard Clauses (return sớm).
+Ngữ cảnh: Class DiscountService có logic rẽ nhánh lồng nhau phức tạp.
+Ràng buộc: Giữ nguyên nghiệp vụ, không đổi input/output, dùng Java 11.
+Định dạng: Trả về mã nguồn Java hoàn chỉnh kèm giải thích ngắn.
+Nhờ đó AI hiểu chính xác cần làm gì và giảm nguy cơ làm thay đổi logic nghiệp vụ.
+
+ A
+Prompt quá chung chung: "Tái cấu trúc code cho đẹp hơn".
+Không có vai trò, ràng buộc hay định dạng đầu ra rõ ràng.
+AI có thể sửa theo nhiều hướng khác nhau và vô tình làm thay đổi nghiệp vụ.
+ 
+C
+Yêu cầu sử dụng Stream API không phù hợp với bài toán logic điều kiện.
+Mục tiêu đề bài là chuyển sang Guard Clauses, không phải tối ưu bằng Stream.
+Dễ làm code phức tạp hơn và có nguy cơ phát sinh lỗi logic khi chuyển đổi.
